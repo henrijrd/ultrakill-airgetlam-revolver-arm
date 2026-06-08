@@ -8,6 +8,10 @@ I didn't add texture to the whole arm because most of it is never visible on scr
 
 This is my first real custom skin, so any feedback is appreciated.
 
+Huge thanks to [CintraSkins](https://thunderstore.io/c/ultrakill/p/CintraSkins/) for the [GitHub repository](https://github.com/EdaKris/cintra-skins/tree/master) with everything needed to make custom skins for ULTRAKILL and a tutorial. I could not have done this without it.
+
+
+
 ## **How to use:**
 
 1. Install this mod manually or with a mod manager. Install ULTRASKINS-GC if you do not have it already. r2modman does this automatically.
@@ -27,7 +31,7 @@ If Airgetlam Revolver Arm does not appear in the list, click the plus button at 
 If using r2modman, click "settings" and "browse data folder".
 ULTRAKILL > profiles > (whichever profile you're using this mod on) > BepInEx > plugins
 5. Open the folder for the skin pack you want to use.
-6. Copy all of the texture image files from that folder. Most have names starting with "T_", but not all. They should be easily identifiable. Paste them into the folder for the skin pack you created.
+6. Copy all of the texture image files from that folder. Most have names starting with "T\_", but not all. They should be easily identifiable. Paste them into the folder for the skin pack you created.
 7. Open the ULTRASKINS menu, activate the skin pack you created, and click apply. Now your weapons will have the custom textures.
 
 If the custom textures do not show up, move the pack you made to the top of the list.

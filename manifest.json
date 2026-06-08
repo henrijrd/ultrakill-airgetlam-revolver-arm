@@ -1,8 +1,8 @@
 {
     "name": "Airgetlam_Revolver_Arm",
     "description": "A Symphogear-themed reskin for the revolver arm.",
-    "version_number": "1.0.0",
-    "website_url": "",
+    "version_number": "1.0.1",
+    "website_url": "https://github.com/henrijrd/ultrakill-airgetlam-revolver-arm",
     "dependencies": [
         "bobthecorn-ULTRASKINS_GC-7.0.0"
     ]
